@@ -1,0 +1,6 @@
+{
+  "name": "PharmaCare Pro",
+  "description": "Offline Pharmacy & Chamber Management Software for Android & Mobile with Device-Locked Licensing and Local Storage",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

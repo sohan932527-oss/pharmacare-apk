@@ -1,0 +1,16 @@
+{
+	"appId": "com.msrit.pharmacarepro",
+	"appName": "PharmaCare Pro",
+	"webDir": "dist",
+	"bundledWebRuntime": false,
+	"android": {
+		"allowMixedContent": true,
+		"captureInput": true,
+		"webContentsDebuggingEnabled": false
+	},
+	"plugins": {
+		"CapacitorHttp": {
+			"enabled": false
+		}
+	}
+}
